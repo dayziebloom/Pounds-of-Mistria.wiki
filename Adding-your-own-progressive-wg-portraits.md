@@ -1,5 +1,5 @@
 ## Portrait Guide & Tips
-This guide only covers Aseprite for now, which can either be bought on Steam or their is a github to build the program yourself as it is open source.
+This guide only covers Aseprite for now, which can either be bought on Steam or there is a github to build the program yourself as it is open source.
 ### Using Aseprite
 [Here is a VERY useful guide for creating weight sprites](https://jazxdl.notion.site/Aseprite-Bulk-Export-For-Sprites-and-Portraits-3d39ec5261f080eaa226e87afb2cf3dd)
 
