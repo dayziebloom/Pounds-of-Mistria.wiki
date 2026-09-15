@@ -1,4 +1,4 @@
-Credit to AnnaNomaly for the original mod, all that the edited version adds so far is a 'weight' condition alongside the pre-existing conditions that check for location, time and weather.
+Credit to AnnaNomaly for the original Dynamic NPC Portraits mod, all that the edited version adds so far is a 'weight' condition alongside the pre-existing conditions that check for location, time and weather.
 
 For the original mod, you can find it [here](https://www.nexusmods.com/fieldsofmistria/mods/535)
 And you can find its documentation [here](https://www.nexusmods.com/fieldsofmistria/mods/535?tab=articles)
