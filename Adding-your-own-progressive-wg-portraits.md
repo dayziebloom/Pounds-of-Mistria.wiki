@@ -1,4 +1,4 @@
-Credit to AnnaNomaly for the original Dynamic NPC Portraits mod, all that the edited version adds so far is a 'weight' condition alongside the pre-existing conditions that check for location, time and weather.
+Credit to AnnaNomaly for the original Dynamic NPC Portraits (DNP) mod, all that the edited version adds so far is a 'weight' condition alongside the pre-existing conditions that check for location, time and weather.
 
 For the original mod, you can find it [here](https://www.nexusmods.com/fieldsofmistria/mods/535)
 And you can find its documentation [here](https://www.nexusmods.com/fieldsofmistria/mods/535?tab=articles)
@@ -21,7 +21,7 @@ function adelines_adipose_rules() {
 }
 ```
 
-Dynamic NPC Portraits (DNP) asks for the array of rules structs that your own mod passes back to it.
+DNP asks for the array of rules structs that your own mod passes back to it.
 `npc` is the lowercase name of the npc you want to target
 `sprite_name` is the prefix of the weight stage for your sprite, without any expression tag. So in this example, this will replace every instance of 'spr_portrait_adeline_spring_(expression)' with 'spr_portrait_adeline_chubby_spring_(expression)'.
 `conditions` determine when your custom portrait will be called in, with `weight` being how much Adeline must weigh before her 'chubby' sprites are shown. `season` is also required for wg mods as just a `weight` condition alone only lets you use 1 set of sprites for all scenarios. Otherwise, beach portraits require the season condition being "summer" but ALSO need a `location` condition of "beach".
