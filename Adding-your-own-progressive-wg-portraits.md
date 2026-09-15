@@ -1,5 +1,28 @@
 ## Portrait Guide & Tips
+This guide only covers Aseprite for now, which can either be bought on Steam or their is a github to build the program yourself as it is open source.
+### Using Aseprite
+[Here is a VERY useful guide for creating weight sprites](https://jazxdl.notion.site/Aseprite-Bulk-Export-For-Sprites-and-Portraits-3d39ec5261f080eaa226e87afb2cf3dd)
 
+Though instead of starting from scratch, you'll need to copy the games' portraits into your main layer, and instead of 'seasons' for each new layer, those will be your weight stages for the season you copied into the main layer.
+### TOMLs
+Portraits are stored in an `images` folder within your mod. For example, the directory for my Adeline Spring portraits would be `The Honorable Adeline's Adipose/images/Adeline/Portraits/Spring/image.png`
+
+Each portrait _MUST HAVE A_ `META.TOML` _FILE OF THE SAME NAME_.
+There is nothing unique between every meta file for modded portraits besides any you'd like to have more than 2 frames.
+By default all your `image_name.meta.toml` file needs to be is this:
+```
+[meta_properties]
+asset_kind = "Animation"
+
+[asset_properties]
+frame_size = [296, 180]
+frame_len = 2
+duration = 0.5
+atlas = "Npc"
+```
+And that's it.
+I'd recommend PowerRename which is part of the free Microsoft PowerToys app on the Microsoft Store. All you have to do is keep copies of every meta file from one of your weight stages in a separate folder, right-click with all of them selected, use PowerRename, and target 'weight_name_1' while replacing with 'weight_name_2'.
+For example I could have all the meta files for `spr_portrait_adeline_slim_spring_(expression)` in this side folder, and PowerRename can target `slim` in those file names and replace them with `pudgy`, making them all `spr_portrait_adeline_pudgy_spring_(expression)`. And then I'd just have to copy all those pudgy meta files back into my mod's image folder in the same spot as the pudgy spring pngs.
 
 ## GML Guide & Tips
 Credit to AnnaNomaly for the original Dynamic NPC Portraits (DNP) mod, all that the edited version adds so far is a 'weight' condition alongside the pre-existing conditions that check for location, time and weather.
