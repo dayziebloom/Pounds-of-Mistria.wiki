@@ -1,1 +1,0 @@
-This wiki will give details about how/why certain parts of the mod function.
